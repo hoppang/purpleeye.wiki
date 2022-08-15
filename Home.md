@@ -1,3 +1,3 @@
-https://google.github.io/styleguide/tsguide.html : 코딩 컨벤션
+https://google.github.io/styleguide/tsguide.html : 코딩 스타일 가이드라인
 
 [[디자인 가이드라인]]
